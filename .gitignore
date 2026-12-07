@@ -1,0 +1,6 @@
+venv/
+*.log
+a1_*.txt
+a2_*.txt
+a3_*.txt
+__pycache__/
